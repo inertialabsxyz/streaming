@@ -1,11 +1,12 @@
 // The 'test_streaming' test program.
 import streaming_will_be_next.aleo;
 program test_streaming.aleo {
-    // @test
-    // script test_it() {
-    //     let result: u32 = streaming_will_be_next.aleo/main(1u32, 2u32);
-    //     assert_eq(result, 3u32);
-    // }
+
+    @test
+    script test_it() {
+
+      streaming.aleo/create_stream(1, )
+    }
 
     // @test
     // @should_fail
